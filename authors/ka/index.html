@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en-gb"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>Author: Pustkowo Guide - Pustkowo Guide</title><meta name="robots" content="noindex, follow"><meta name="generator" content="Publii Open-Source CMS for Static Site"><link rel="alternate" type="application/atom+xml" href="https://pustkowo.org/en/feed.xml" title="Pustkowo Guide - RSS"><link rel="alternate" type="application/json" href="https://pustkowo.org/en/feed.json" title="Pustkowo Guide - JSON"><meta property="og:title" content="Author: Pustkowo Guide - Pustkowo Guide"><meta property="og:image" content="https://pustkowo.org/en/media/website/pustkowo-social-en.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Pustkowo. Reading the Traces | Western Pomerania"><meta property="og:description" content="Explore Pustkowo in Western Pomerania through its history, natural landscape and cycling routes. A digital guide to the traces left in the landscape."><meta property="og:url" content="https://pustkowo.org/en/authors/ka/"><meta property="og:type" content="website"><link rel="shortcut icon" href="https://pustkowo.org/en/media/website/favicon.png" type="image/png"><link rel="preload" href="https://pustkowo.org/en/assets/dynamic/fonts/librefranklin/librefranklin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="https://pustkowo.org/en/assets/dynamic/fonts/librefranklin/librefranklin-italic.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="https://pustkowo.org/en/assets/css/fontawesome-all.min.css?v&#x3D;85514f933f9e0b82460af63f1a403fa5"><link rel="stylesheet" href="https://pustkowo.org/en/assets/css/style.css?v&#x3D;08c3cd9a40ce621ad0bf5eb9df23210a"><script type="application/ld+json">{"@context":"http://schema.org","@type":"Organization","name":"Pustkowo Guide","logo":"https://pustkowo.org/en/media/website/pustkowo_logo_lichen_bottom.svg","url":"https://pustkowo.org/en/"}</script><noscript><style>img[loading] {
+<!DOCTYPE html><html lang="en-gb"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>Author: Pustkowo Guide - Pustkowo Guide</title><meta name="robots" content="noindex, follow"><meta name="generator" content="Publii Open-Source CMS for Static Site"><link rel="alternate" type="application/atom+xml" href="https://pustkowo.org/en/feed.xml" title="Pustkowo Guide - RSS"><link rel="alternate" type="application/json" href="https://pustkowo.org/en/feed.json" title="Pustkowo Guide - JSON"><meta property="og:title" content="Author: Pustkowo Guide - Pustkowo Guide"><meta property="og:image" content="https://pustkowo.org/en/media/website/pustkowo-social-en.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Pustkowo. Reading the Traces | Western Pomerania"><meta property="og:description" content="Explore Pustkowo in Western Pomerania through its history, natural landscape and cycling routes. A digital guide to the traces left in the landscape."><meta property="og:url" content="https://pustkowo.org/en/authors/ka/"><meta property="og:type" content="website"><link rel="shortcut icon" href="https://pustkowo.org/en/media/website/favicon.png" type="image/png"><link rel="preload" href="https://pustkowo.org/en/assets/dynamic/fonts/librefranklin/librefranklin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="https://pustkowo.org/en/assets/dynamic/fonts/librefranklin/librefranklin-italic.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="https://pustkowo.org/en/assets/css/fontawesome-all.min.css?v&#x3D;85514f933f9e0b82460af63f1a403fa5"><link rel="stylesheet" href="https://pustkowo.org/en/assets/css/style.css?v&#x3D;0241076730f75de259c14af4bb8c5301"><script type="application/ld+json">{"@context":"http://schema.org","@type":"Organization","name":"Pustkowo Guide","logo":"https://pustkowo.org/en/media/website/pustkowo_logo_lichen_bottom.svg","url":"https://pustkowo.org/en/"}</script><noscript><style>img[loading] {
                     opacity: 1;
                 }</style></noscript><style>html.pk-wait, html.pk-wait body { overflow: hidden; }
 #pk-wait { position: fixed; inset: 0; z-index: 2147482000; background: #F1EBDE; }
@@ -1395,6 +1395,7 @@ roots.forEach(function(root){
     b.querySelectorAll('.pk-snd').forEach(function(x){x.remove();});
     var ic=document.createElement('span'); ic.className='pk-snd pk-voice'; ic.setAttribute('aria-hidden','true'); ic.innerHTML=SVG; b.appendChild(ic);
     var a=new Audio(b.getAttribute('data-voice')+'-'+lang+'.mp3'); a.preload='none';
+    b._pkAudio=a;
     var talking=false;
     b.setAttribute('aria-label',labels[lang]); b.setAttribute('aria-pressed','false');
     function playV(){var p=v.play();if(p&&p.catch)p.catch(function(){});}
@@ -1505,7 +1506,7 @@ roots.forEach(function(root){
 #pkv.is-zoomed .pkv-nav,#pkv.is-zoomed .pkv-cap{opacity:0;pointer-events:none}
 @keyframes pkvFade{from{opacity:0}to{opacity:1}}
 @keyframes pkvIn{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
-@media screen and (max-width:736px){.pkv-stage{padding:0}.pkv-cap{font-size:15px;padding:0 64px 16px;min-height:44px}.pkv-nav{top:auto;bottom:10px;margin:0;width:40px;height:40px}.pkv-prev{left:12px}.pkv-next{right:12px}}
+@media screen and (max-width:736px){.pkv-stage{padding:0}.pkv-cap{font-size:15px;padding:0 20px 66px}.pkv-nav{top:auto;bottom:10px;margin:0;width:40px;height:40px}.pkv-prev{left:12px}.pkv-next{right:12px}}
 @media (prefers-reduced-motion:reduce){#pkv.is-open,#pkv.pkv-anim .pkv-stage img{animation:none}#pkv.pkv-ease .pkv-stage img{transition:none}}</style><script>(function(){
   var EN=(document.documentElement.lang||'').toLowerCase().indexOf('en')===0;
   var SEL='figure.guide-figure img, figure.guide-panel img, figure.guide-diptych img';
@@ -1531,26 +1532,26 @@ roots.forEach(function(root){
       if(e.key==='Escape')close();else if(e.key==='ArrowLeft')go(-1);else if(e.key==='ArrowRight')go(1);});
     window.addEventListener('resize',function(){if(v.classList.contains('is-open')){reset();base=null;measure();}});
   }
-  function gallery(){var seen=[];return [].filter.call(document.querySelectorAll(SEL),function(i){
+  function gallery(){return [].filter.call(document.querySelectorAll(SEL),function(i){
     if(i.classList.contains('pk-spot-img')||i.closest('figure.pk-spots'))return false;
-    var sw=i.closest('.pk-timeswitch');if(sw){if(seen.indexOf(sw)>-1)return false;seen.push(sw);}return true;});}
+    return true;});}
   function shown(el){var sw=el.closest('.pk-timeswitch');var a=sw&&sw.querySelector('.pk-ts-img.is-active');return a?(a.tagName==='IMG'?a:(a.querySelector('img')||el)):el;}
   function mid(el){var ss=el.getAttribute('srcset'),best=null,w=0;if(ss)ss.split(',').forEach(function(p){var a=p.trim().split(/\s+/),n=parseInt(a[1])||0;if(n>w){w=n;best=a[0];}});return best||el.currentSrc||el.src;}
   function show(i,anim){
-    idx=(i+list.length)%list.length;var el=shown(list[idx]),f=el.closest('figure.guide-figure,figure.guide-panel,figure.guide-diptych')||el.closest('figure'),c=f&&f.querySelector(':scope>figcaption');
-    reset();full=el.getAttribute('src');img.src=mid(el);img.alt=el.alt||'';cap.innerHTML=c?c.innerHTML:'';
+    idx=(i+list.length)%list.length;var el=list[idx],f=el.closest('figure.guide-figure,figure.guide-panel,figure.guide-diptych')||el.closest('figure'),c=f&&f.querySelector(':scope>figcaption');
+    reset();full=el.getAttribute('src');img.src=mid(el);img.alt=el.alt||'';var cc=c?c.cloneNode(true):null;if(cc)[].forEach.call(cc.querySelectorAll('.pk-ckey,.pk-ts-buttons,.pk-mapkey,svg,i,button'),function(x){x.remove();});cap.innerHTML=cc?cc.innerHTML.trim():'';
+    var sw=el.closest('.pk-timeswitch');if(sw){var labs=(sw.getAttribute('data-labels')||'').split('|'),k=[].indexOf.call(sw.querySelectorAll('.pk-ts-img'),el.closest('.pk-ts-img'));if(labs[k])cap.innerHTML='<strong style="font-style:normal">'+labs[k]+'</strong> · '+cap.innerHTML;}
     count.textContent=(idx+1)+' / '+list.length;v.classList.toggle('pkv-single',list.length<2);
     if(anim!==false){v.classList.remove('pkv-anim');void v.offsetWidth;v.classList.add('pkv-anim');}
   }
-  function open(el){if(!v)build();list=gallery();var sw=el.closest('.pk-timeswitch'),i=-1;
-    list.forEach(function(x,k){if(x===el||(sw&&x.closest('.pk-timeswitch')===sw))i=k;});if(i<0){list=[el];i=0;}
+  function open(el){if(!v)build();list=gallery();el=shown(el);var i=list.indexOf(el);if(i<0){list=[el];i=0;}
     lastFocus=document.activeElement;show(i,false);v.classList.add('is-open');v.setAttribute('aria-hidden','false');
     document.documentElement.style.overflow='hidden';}
   function close(){v.classList.remove('is-open','pkv-anim');v.setAttribute('aria-hidden','true');document.documentElement.style.overflow='';reset();
     setTimeout(function(){if(!v.classList.contains('is-open'))img.removeAttribute('src');},200);if(lastFocus&&lastFocus.focus)lastFocus.focus({preventScroll:true});}
   function go(d){if(list.length>1)show(idx+d);}
   function measure(){if(!img.naturalWidth)return;var r=img.getBoundingClientRect();base={w:r.width/s,h:r.height/s};
-    var natW=img.naturalWidth,fw=parseInt(list[idx]&&shown(list[idx]).getAttribute('width'))||0;
+    var natW=img.naturalWidth,fw=parseInt(list[idx]&&list[idx].getAttribute('width'))||0;
     if(/\.svg/i.test(img.src))natW=Math.max(natW,2400);
     maxS=Math.min(4,Math.max(natW,fw)*1.25/base.w);if(maxS<1.15)maxS=1;v.classList.toggle('can-zoom',maxS>1);}
   function apply(){img.style.transform=s>1?'translate('+tx+'px,'+ty+'px) scale('+s+')':'';v.classList.toggle('is-zoomed',s>1);}
@@ -1613,4 +1614,28 @@ roots.forEach(function(root){
     var ok=(col-fr.width)>=360&&last&&last.getBoundingClientRect().bottom>=fr.bottom-10;
     if(!ok){f.classList.remove('pk-portrait');f.classList.add('pk-portrait-off');}});}
   window.addEventListener('load',guard);var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(guard,150);});
-});</script><script>document.querySelectorAll('.pk-character[data-label]').forEach(function(b){b.setAttribute('aria-label',b.getAttribute('data-label'));});</script></body></html>
+});</script><script>document.querySelectorAll('.pk-character[data-label]').forEach(function(b){b.setAttribute('aria-label',b.getAttribute('data-label'));});</script><script>(function(){
+  var cap=document.createElement('div'); cap.className='pk-cap'; cap.setAttribute('aria-hidden','true'); document.body.appendChild(cap);
+  var cur=null, shown=-1;
+  function tick(){
+    if(!cur) return;
+    var t=cur.a.currentTime, i=-1;
+    for(var k=0;k<cur.c.length;k++){ if(t>=cur.c[k]) i=k; }
+    if(i>=cur.s.length) i=-1;
+    if(i!==shown){ shown=i; if(i<0){cap.classList.remove('is-on');} else {cap.textContent=cur.s[i]; cap.classList.add('is-on');} }
+    requestAnimationFrame(tick);
+  }
+  document.addEventListener('pk:voice-start',function(){
+    var b=document.querySelector('.pk-character[aria-pressed="true"]');
+    if(!b||!b._pkAudio||!b.getAttribute('data-caption')) return;
+    cur={a:b._pkAudio, s:b.getAttribute('data-caption').split('|'), c:(b.getAttribute('data-cues')||'').split('|').map(parseFloat)};
+    shown=-1; requestAnimationFrame(tick);
+  });
+  document.addEventListener('pk:voice-end',function(){ cur=null; shown=-1; cap.classList.remove('is-on'); });
+})();</script><script>document.addEventListener('pk:voice-start',function(){
+  var c=document.querySelector('.pk-cap'), b=document.querySelector('.pk-character[aria-pressed="true"]');
+  if(!c||!b) return;
+  if(window.innerWidth<=736){ c.style.left=''; c.style.maxWidth=''; return; }
+  var r=b.closest('p').getBoundingClientRect();
+  c.style.left=(r.left+r.width/2)+'px'; c.style.maxWidth=Math.min(560,r.width-32)+'px';
+});</script></body></html>
