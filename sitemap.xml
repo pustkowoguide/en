@@ -149,26 +149,6 @@
 </image:image>
 </url>
 <url>
-<loc>https://pustkowo.org/en/co-pominely-pocztowki.html</loc>
-<lastmod>2026-12-03T00:09:40+01:00</lastmod>
-<image:image>
-<image:loc>https://pustkowo.org/en/media/posts/32/pustchow-hauptstrasse-viewpoints-map-1938-2.jpg</image:loc>
-<image:title><![CDATA[1938 map of Pustchow with the three postcard viewpoints marked]]></image:title>
-</image:image>
-<image:image>
-<image:loc>https://pustkowo.org/en/media/posts/32/pustchow-hauptstrasse-from-west-c1925-2.jpg</image:loc>
-<image:title><![CDATA[Postcard of Hauptstraße in Pustchow around 1925, a sandy road lined with birches]]></image:title>
-</image:image>
-<image:image>
-<image:loc>https://pustkowo.org/en/media/posts/32/pustchow-hauptstrasse-dorf-idyll-c1933.jpg</image:loc>
-<image:title><![CDATA[Postcard Dorf-Idyll, around 1933, three people walking down a sandy village street]]></image:title>
-</image:image>
-<image:image>
-<image:loc>https://pustkowo.org/en/media/posts/32/pustchow-hauptstrasse-from-east-1938.jpg</image:loc>
-<image:title><![CDATA[Postcard of Hauptstraße in Pustchow, 1938, with the village sign, flagpoles and an empty inn garden]]></image:title>
-</image:image>
-</url>
-<url>
 <loc>https://pustkowo.org/en/contact-contribute.html</loc>
 <lastmod>2026-11-23T21:13:06+01:00</lastmod>
 <image:image>
@@ -278,11 +258,11 @@
 </url>
 <url>
 <loc>https://pustkowo.org/en/sources-and-materials.html</loc>
-<lastmod>2026-12-04T19:38:14+01:00</lastmod>
+<lastmod>2026-12-04T23:23:59+01:00</lastmod>
 </url>
 <url>
 <loc>https://pustkowo.org/en/southern-route.html</loc>
-<lastmod>2026-12-04T17:13:23+01:00</lastmod>
+<lastmod>2026-12-04T23:38:11+01:00</lastmod>
 <image:image>
 <image:loc>https://pustkowo.org/en/media/posts/11/01_road_to_drezewo.jpg</image:loc>
 <image:title><![CDATA[Tree-lined road towards Dreżewo]]></image:title>
@@ -366,7 +346,7 @@
 </url>
 <url>
 <loc>https://pustkowo.org/en/western-route.html</loc>
-<lastmod>2026-12-02T23:31:54+01:00</lastmod>
+<lastmod>2026-12-04T23:37:48+01:00</lastmod>
 <image:image>
 <image:loc>https://pustkowo.org/en/media/posts/10/Pobierowo_postcard_clean.jpg</image:loc>
 <image:title><![CDATA[Historical postcard of Pobierowo with four views of wooden holiday houses among the pines]]></image:title>
@@ -398,6 +378,26 @@
 <image:image>
 <image:loc>https://pustkowo.org/en/media/posts/16/quiz-owl.jpg</image:loc>
 <image:title><![CDATA[Tawny owls, hand-coloured plate by John Gould]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://pustkowo.org/en/what-the-postcards-left-out.html</loc>
+<lastmod>2026-12-04T23:52:04+01:00</lastmod>
+<image:image>
+<image:loc>https://pustkowo.org/en/media/posts/32/pustchow-hauptstrasse-viewpoints-map-1938-2.jpg</image:loc>
+<image:title><![CDATA[1938 map of Pustchow with the three postcard viewpoints marked]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://pustkowo.org/en/media/posts/32/pustchow-hauptstrasse-from-west-c1925-2.jpg</image:loc>
+<image:title><![CDATA[Postcard of Hauptstraße in Pustchow around 1925, a sandy road lined with birches]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://pustkowo.org/en/media/posts/32/pustchow-hauptstrasse-dorf-idyll-c1933.jpg</image:loc>
+<image:title><![CDATA[Postcard Dorf-Idyll, around 1933, three people walking down a sandy village street]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://pustkowo.org/en/media/posts/32/pustchow-hauptstrasse-from-east-1938.jpg</image:loc>
+<image:title><![CDATA[Postcard of Hauptstraße in Pustchow, 1938, with the village sign, flagpoles and an empty inn garden]]></image:title>
 </image:image>
 </url>
 </urlset>
