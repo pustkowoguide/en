@@ -110,7 +110,11 @@
 </url>
 <url>
 <loc>https://pustkowo.org/en/about.html</loc>
-<lastmod>2026-11-20T13:55:46+01:00</lastmod>
+<lastmod>2026-12-05T01:27:52+01:00</lastmod>
+<image:image>
+<image:loc>https://pustkowo.org/en/media/files/ka-hieroglif.svg</image:loc>
+<image:title><![CDATA[Hieroglyph ka]]></image:title>
+</image:image>
 <image:image>
 <image:loc>https://pustkowo.org/en/media/posts/26/pk-band.png</image:loc>
 <image:title><![CDATA[]]></image:title>
@@ -153,14 +157,6 @@
 <lastmod>2026-11-23T21:13:06+01:00</lastmod>
 <image:image>
 <image:loc>https://pustkowo.org/en/media/posts/27/pk-band.png</image:loc>
-<image:title><![CDATA[]]></image:title>
-</image:image>
-</url>
-<url>
-<loc>https://pustkowo.org/en/get-updates.html</loc>
-<lastmod>2026-11-23T21:10:04+01:00</lastmod>
-<image:image>
-<image:loc>https://pustkowo.org/en/media/posts/28/pk-band.png</image:loc>
 <image:title><![CDATA[]]></image:title>
 </image:image>
 </url>
@@ -262,7 +258,7 @@
 </url>
 <url>
 <loc>https://pustkowo.org/en/southern-route.html</loc>
-<lastmod>2026-12-04T23:38:11+01:00</lastmod>
+<lastmod>2026-12-05T02:32:14+01:00</lastmod>
 <image:image>
 <image:loc>https://pustkowo.org/en/media/posts/11/01_road_to_drezewo.jpg</image:loc>
 <image:title><![CDATA[Tree-lined road towards Dreżewo]]></image:title>
@@ -346,7 +342,7 @@
 </url>
 <url>
 <loc>https://pustkowo.org/en/western-route.html</loc>
-<lastmod>2026-12-04T23:37:48+01:00</lastmod>
+<lastmod>2026-12-05T02:30:45+01:00</lastmod>
 <image:image>
 <image:loc>https://pustkowo.org/en/media/posts/10/Pobierowo_postcard_clean.jpg</image:loc>
 <image:title><![CDATA[Historical postcard of Pobierowo with four views of wooden holiday houses among the pines]]></image:title>
